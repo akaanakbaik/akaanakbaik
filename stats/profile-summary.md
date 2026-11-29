@@ -1,45 +1,45 @@
 # Profile Metrics Summary
 
-Generated: 29 Nov 2026, 10:44
+Generated: 29 Nov 2026, 20:20
 
 ## Account
 
 | Metric | Value |
 | --- | ---: |
-| Public repos | 115 |
-| Original repos | 94 |
+| Public repos | 116 |
+| Original repos | 95 |
 | Forked repos | 21 |
 | Archived repos | 0 |
-| Active repos (90d) | 35 |
+| Active repos (90d) | 36 |
 | Followers | 99 |
-| Following | 73 |
+| Following | 75 |
 | Public gists | 0 |
 | Total stars | 515 |
 | Total forks | 27 |
 | Total watchers | 13 |
-| Total repo size | 893.7 MB |
+| Total repo size | 905.6 MB |
 | Top language | JavaScript |
 
 ## Code Totals (scanned from all repositories)
 
 | Metric | Value |
 | --- | ---: |
-| Source files counted | 18,286 |
-| Tracked source candidates | 18,288 |
+| Source files counted | 18,305 |
+| Tracked source candidates | 18,307 |
 | Excluded source candidates | 2 |
-| Source lines (physical) | 3,513,889 |
-| Source lines (non-empty) | 3,265,887 |
-| Source characters (Unicode) | 149,294,490 |
-| Non-whitespace characters | 113,531,601 |
-| Bytes scanned | 143.78 MB |
+| Source lines (physical) | 3,515,910 |
+| Source lines (non-empty) | 3,267,794 |
+| Source characters (Unicode) | 149,361,132 |
+| Non-whitespace characters | 113,576,447 |
+| Bytes scanned | 143.85 MB |
 
 ## Lines of Code per Language
 
 | Language | Lines | Chars | Files |
 | --- | ---: | ---: | ---: |
 | JavaScript | 2,045,278 | 97,654,674 | 9,361 |
-| TypeScript | 805,387 | 34,085,209 | 5,589 |
-| Python | 125,368 | 5,833,938 | 940 |
+| TypeScript | 807,192 | 34,146,016 | 5,606 |
+| Python | 125,470 | 5,839,773 | 942 |
 | Kotlin | 89,564 | 4,514,728 | 512 |
 | CSS | 61,868 | 2,249,536 | 112 |
 | C++ | 37,192 | 1,106,284 | 662 |
@@ -85,44 +85,44 @@ Generated: 29 Nov 2026, 10:44
 | Distinct languages | 42 |
 | Shannon entropy | 2.504 bits (max 5.392) |
 | Redundancy | 53.6% |
-| Herfindahl-Hirschman Index | 2626.1 (×10⁴) |
+| Herfindahl-Hirschman Index | 2624.8 (×10⁴) |
 | Gini coefficient | 0.8967 |
-| CR₃ concentration | 77.23% |
-| CR₅ concentration | 89.13% |
+| CR₃ concentration | 77.26% |
+| CR₅ concentration | 89.15% |
 | Pareto 80% coverage | top 4 of 42 languages |
-| Top language share | 43.58% |
+| Top language share | 43.53% |
 | Geometric mean bytes | 6.4K |
-| Coefficient of variation | 3.167 |
+| Coefficient of variation | 3.166 |
 
 ## Activity & Streak
 
 | Metric | Value |
 | --- | ---: |
-| Current streak | 0 days |
+| Current streak | 1 day |
 | Longest streak | 80 days |
-| Active days (365d) | 207 |
-| Total contributions (365d) | 4070 |
-| Total commits | 3,285 |
+| Active days (365d) | 208 |
+| Total contributions (365d) | 4080 |
+| Total commits | 3,294 |
 | Pull requests | 52 |
 | Issues | 15 |
 | PR reviews | 0 |
 | Repos contributed | 4 |
 | Peak coding hour | 23:00 WIB |
-| Circular mean hour | 20.4:00 |
+| Circular mean hour | 20.3:00 |
 | Busiest weekday | Sun |
-| Commits sampled | 3,473 |
+| Commits sampled | 3,482 |
 
 ## Language Bytes
 
 | Language | Repos | Bytes | Share |
 | --- | ---: | ---: | ---: |
-| JavaScript | 71 | 22826619 | 43.58% |
-| TypeScript | 30 | 11629969 | 22.21% |
-| Python | 15 | 5990359 | 11.44% |
-| Kotlin | 4 | 4508854 | 8.61% |
-| CSS | 52 | 1727531 | 3.30% |
-| C++ | 9 | 1114294 | 2.13% |
-| Jupyter Notebook | 1 | 1077015 | 2.06% |
+| JavaScript | 71 | 22826619 | 43.53% |
+| TypeScript | 31 | 11690776 | 22.29% |
+| Python | 16 | 5996194 | 11.43% |
+| Kotlin | 4 | 4508854 | 8.60% |
+| CSS | 52 | 1727531 | 3.29% |
+| C++ | 9 | 1114294 | 2.12% |
+| Jupyter Notebook | 1 | 1077015 | 2.05% |
 | HTML | 52 | 1046445 | 2.00% |
 | Java | 7 | 938571 | 1.79% |
 | C | 7 | 447195 | 0.85% |

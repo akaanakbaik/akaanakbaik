@@ -62,7 +62,7 @@
 <rect x="196" y="328" width="39.18" height="24" rx="8" fill="url(#bar)"/>
 <text x="180" y="348" text-anchor="end" fill="#e2e8f0" font-size="12.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">apisku</text>
 <text x="966.00" y="348" fill="#ffffff" font-size="12.5" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">70,217 lines</text>
-<text x="1226" y="348" text-anchor="end" fill="#94a3b8" font-size="11.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">2.2% · 319 files</text>
+<text x="1226" y="348" text-anchor="end" fill="#94a3b8" font-size="11.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">2.1% · 319 files</text>
 </g><g>
 <rect x="196" y="362" width="754" height="24" rx="8" fill="#ffffff" fill-opacity="0.035"/>
 <rect x="196" y="362" width="32.11" height="24" rx="8" fill="url(#bar)"/>
@@ -114,7 +114,7 @@
 </g><g transform="translate(30 674)">
 <rect width="165" height="54" rx="12" fill="#0d1322" stroke="#4338ca" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">RANKED</text>
-<text x="14" y="42" fill="#4338ca" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">15 of 95</text>
+<text x="14" y="42" fill="#4338ca" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">15 of 96</text>
 </g><g transform="translate(205 674)">
 <rect width="180" height="54" rx="12" fill="#0d1322" stroke="#764ba2" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">TOP 15 SHARE</text>
@@ -126,11 +126,11 @@
 </g><g transform="translate(585 674)">
 <rect width="165" height="54" rx="12" fill="#0d1322" stroke="#0e7490" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">REPOS SCANNED</text>
-<text x="14" y="42" fill="#0e7490" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">115</text>
+<text x="14" y="42" fill="#0e7490" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">116</text>
 </g><g transform="translate(760 674)">
 <rect width="190" height="54" rx="12" fill="#0d1322" stroke="#b45309" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">TOTAL CENSUS</text>
 <text x="14" y="42" fill="#b45309" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">3.3M lines</text>
 </g>
-<text x="30" y="748" fill="#64748b" font-size="11" font-family="Inter,'Segoe UI',system-ui,sans-serif">Bar length is non-blank tracked source lines per repository · generated 29 Nov 2026, 10:44</text>
+<text x="30" y="748" fill="#64748b" font-size="11" font-family="Inter,'Segoe UI',system-ui,sans-serif">Bar length is non-blank tracked source lines per repository · generated 29 Nov 2026, 20:20</text>
 </svg>
