@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "30 Nov 2026, 10:25",
+  "generatedAt": "30 Nov 2026, 22:22",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -12,8 +12,8 @@
   "totalStars": 515,
   "totalForks": 27,
   "totalWatchers": 13,
-  "totalSize": "905.7 MB",
-  "totalSizeKb": 927465,
+  "totalSize": "920.4 MB",
+  "totalSizeKb": 942515,
   "topLanguage": "JavaScript",
   "accountAge": "2y 3m",
   "accountAgePrecise": "2 years 3 months",
@@ -22,24 +22,24 @@
   "recentRepo": "SakuSains",
   "largestRepo": "Hacktoberfest2025-3",
   "languageDistribution": {
-    "totalBytes": 52440736,
+    "totalBytes": 52499544,
     "languagesCount": 42,
-    "entropy": 2.503688631304641,
+    "entropy": 2.503306448480223,
     "entropyMax": 5.392317422778761,
-    "redundancy": 0.5356933883883928,
-    "hhi": 2624.8082978112316,
-    "gini": 0.8967033885006241,
-    "cr3": 77.25595041229018,
-    "cr5": 89.14820341194296,
+    "redundancy": 0.5357642638199471,
+    "hhi": 2623.932547088778,
+    "gini": 0.8967390858716431,
+    "cr3": 77.28142743487449,
+    "cr5": 89.16035918331025,
     "pareto80": {
       "count": 4,
       "totalCount": 42,
-      "share": 0.8585394949453036
+      "share": 0.8586979536431784
     },
-    "topShare": 43.528410814066376,
-    "geomeanBytes": 6357.658180933579,
+    "topShare": 43.479651937548255,
+    "geomeanBytes": 6358.417766783454,
     "medianBytes": 4632.5,
-    "cv": 3.1661008908130457,
+    "cv": 3.16551997273321,
     "byBytes": [
       {
         "name": "JavaScript",
@@ -48,7 +48,7 @@
       },
       {
         "name": "TypeScript",
-        "bytes": 11690776,
+        "bytes": 11749584,
         "repos": 31
       },
       {
@@ -425,14 +425,14 @@
   },
   "codeTotals": {
     "totals": {
-      "files": 18305,
-      "lines": 3515910,
-      "codeLines": 3267794,
-      "chars": 149361132,
-      "nonWsChars": 113576447,
-      "bytes": 150835529
+      "files": 18320,
+      "lines": 3517514,
+      "codeLines": 3269282,
+      "chars": 149419940,
+      "nonWsChars": 113617689,
+      "bytes": 150894337
     },
-    "scannedFiles": 18307,
+    "scannedFiles": 18322,
     "excludedFiles": 2,
     "exclusionSamples": [
       {
@@ -458,11 +458,11 @@
       },
       {
         "name": "TypeScript",
-        "files": 5606,
-        "lines": 876156,
-        "codeLines": 807192,
-        "chars": 34146016,
-        "bytes": 34184567
+        "files": 5621,
+        "lines": 877760,
+        "codeLines": 808680,
+        "chars": 34204824,
+        "bytes": 34243375
       },
       {
         "name": "Python",
@@ -1161,6 +1161,16 @@
         "topLanguage": "JavaScript"
       },
       {
+        "repo": "SakuSains",
+        "files": 34,
+        "lines": 3625,
+        "codeLines": 3395,
+        "chars": 125450,
+        "nonWsChars": 86088,
+        "bytes": 125450,
+        "topLanguage": "TypeScript"
+      },
+      {
         "repo": "dastermv2",
         "files": 19,
         "lines": 3215,
@@ -1239,16 +1249,6 @@
         "nonWsChars": 53637,
         "bytes": 72649,
         "topLanguage": "JavaScript"
-      },
-      {
-        "repo": "SakuSains",
-        "files": 19,
-        "lines": 2021,
-        "codeLines": 1907,
-        "chars": 66642,
-        "nonWsChars": 44846,
-        "bytes": 66642,
-        "topLanguage": "TypeScript"
       },
       {
         "repo": "ai-cli",
@@ -2149,22 +2149,22 @@
     "pullRequests": 52,
     "issues": 15,
     "reposContributed": 4,
-    "totalCommitContributions": 3263,
+    "totalCommitContributions": 3266,
     "totalIssueContributions": 4,
     "totalPRContributions": 19,
     "totalPRReviews": 0,
     "totalRepositoryContributions": 55,
-    "totalContributions": 4045
+    "totalContributions": 4048
   },
   "streak": {
-    "currentStreak": 1,
+    "currentStreak": 2,
     "longest": 80,
-    "lastActiveDate": "2026-11-29",
-    "activeDays": 208,
-    "totalContributions": 4045
+    "lastActiveDate": "2026-11-30",
+    "activeDays": 209,
+    "totalContributions": 4048
   },
   "commitHours": {
-    "sampled": 3483,
+    "sampled": 3486,
     "hourCounts": [
       153,
       55,
@@ -2179,7 +2179,7 @@
       80,
       161,
       150,
-      115,
+      118,
       99,
       97,
       150,
@@ -2192,7 +2192,7 @@
       396
     ],
     "weekdayCounts": [
-      505,
+      508,
       468,
       466,
       528,
@@ -2215,7 +2215,7 @@
         11,
         24,
         63,
-        11,
+        14,
         4,
         2,
         24,
@@ -2395,8 +2395,8 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.339550276334553,
-    "circularStd": 6.289762351960255,
+    "circularMean": 20.327549372450537,
+    "circularStd": 6.294410879931905,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2421,35 +2421,35 @@
         "count": 125
       }
     ],
-    "latestDate": "2026-11-29T14:02:12Z",
+    "latestDate": "2026-11-30T06:48:57Z",
     "rhythm": {
       "label": "Night Owl",
       "emoji": "🦉",
-      "share": 0.3275911570485214,
+      "share": 0.3273092369477912,
       "buckets": [
         {
           "name": "Night Owl",
           "emoji": "🦉",
           "count": 1141,
-          "pct": 32.759115704852135
+          "pct": 32.730923694779115
         },
         {
           "name": "Early Bird",
           "emoji": "🐦",
           "count": 520,
-          "pct": 14.929658340511054
+          "pct": 14.91681009753299
         },
         {
           "name": "Day Coder",
           "emoji": "☀️",
-          "count": 852,
-          "pct": 24.46167097329888
+          "count": 855,
+          "pct": 24.52667814113597
         },
         {
           "name": "Evening",
           "emoji": "🌆",
           "count": 970,
-          "pct": 27.849554981337928
+          "pct": 27.82558806655192
         }
       ],
       "peakHour": 23
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 24,
+      "daysSincePush": 25,
       "commits": 171,
-      "score": 10.001318025126768,
+      "score": 9.97553242758157,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.5866462195100318,
-      "scorePct": 88.92842382720984
+      "recency": 0.5737534207374327,
+      "scorePct": 88.6991467917855
     },
     {
       "name": "portofoliov2",
@@ -2508,15 +2508,15 @@
       "pullRequests": 2,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 30,
+      "daysSincePush": 31,
       "commits": 142,
-      "score": 8.80425455634958,
+      "score": 8.781687689362442,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 2,
-      "recency": 0.513417119032592,
-      "scorePct": 78.28452996921622
+      "recency": 0.5021336855390237,
+      "scorePct": 78.08387282514356
     },
     {
       "name": "dastermv2",
@@ -2544,15 +2544,15 @@
       "pullRequests": 6,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 18,
+      "daysSincePush": 19,
       "commits": 77,
-      "score": 7.473247417065586,
+      "score": 7.443783998809878,
       "stars": 2,
       "forks": 0,
       "watchers": 0,
       "prs": 6,
-      "recency": 0.6703200460356393,
-      "scorePct": 66.44965313579118
+      "recency": 0.6555883369077856,
+      "scorePct": 66.18767413067812
     }
   ]
 }
