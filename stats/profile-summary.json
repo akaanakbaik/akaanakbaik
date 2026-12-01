@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "30 Nov 2026, 22:22",
+  "generatedAt": "01 Dec 2026, 13:51",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -12,10 +12,10 @@
   "totalStars": 515,
   "totalForks": 27,
   "totalWatchers": 13,
-  "totalSize": "920.4 MB",
-  "totalSizeKb": 942515,
+  "totalSize": "920.5 MB",
+  "totalSizeKb": 942577,
   "topLanguage": "JavaScript",
-  "accountAge": "2y 3m",
+  "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 3 months",
   "accountCreatedAt": "2024-08-03T01:58:16Z",
   "topRepo": "pterodactyl-gateway",
@@ -2458,8 +2458,8 @@
   "codingAge": {
     "years": 2,
     "months": 3,
-    "days": 27,
-    "totalDays": 849,
+    "days": 28,
+    "totalDays": 850,
     "label": "2 years 3 months",
     "createdAt": "2024-08-03T01:58:16Z"
   },
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 25,
+      "daysSincePush": 26,
       "commits": 171,
-      "score": 9.97553242758157,
+      "score": 9.950313523401684,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.5737534207374327,
-      "scorePct": 88.6991467917855
+      "recency": 0.5611439686474896,
+      "scorePct": 88.474908607005
     },
     {
       "name": "portofoliov2",
@@ -2544,15 +2544,15 @@
       "pullRequests": 6,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 19,
+      "daysSincePush": 20,
       "commits": 77,
-      "score": 7.443783998809878,
+      "score": 7.414968101854217,
       "stars": 2,
       "forks": 0,
       "watchers": 0,
       "prs": 6,
-      "recency": 0.6555883369077856,
-      "scorePct": 66.18767413067812
+      "recency": 0.6411803884299546,
+      "scorePct": 65.9314526715668
     }
   ]
 }
