@@ -44,7 +44,7 @@
 <rect x="196" y="226" width="106.91" height="24" rx="8" fill="url(#bar)"/>
 <text x="180" y="246" text-anchor="end" fill="#e2e8f0" font-size="12.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">kelvdra-bails</text>
 <text x="966.00" y="246" fill="#ffffff" font-size="12.5" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">191,595 lines</text>
-<text x="1226" y="246" text-anchor="end" fill="#94a3b8" font-size="11.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">5.9% · 189 files</text>
+<text x="1226" y="246" text-anchor="end" fill="#94a3b8" font-size="11.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">5.8% · 189 files</text>
 </g><g>
 <rect x="196" y="260" width="754" height="24" rx="8" fill="#ffffff" fill-opacity="0.035"/>
 <rect x="196" y="260" width="89.43" height="24" rx="8" fill="url(#bar)"/>
@@ -56,7 +56,7 @@
 <rect x="196" y="294" width="50.23" height="24" rx="8" fill="url(#bar)"/>
 <text x="180" y="314" text-anchor="end" fill="#e2e8f0" font-size="12.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">SmartIsland</text>
 <text x="966.00" y="314" fill="#ffffff" font-size="12.5" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">90,021 lines</text>
-<text x="1226" y="314" text-anchor="end" fill="#94a3b8" font-size="11.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">2.8% · 511 files</text>
+<text x="1226" y="314" text-anchor="end" fill="#94a3b8" font-size="11.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">2.7% · 511 files</text>
 </g><g>
 <rect x="196" y="328" width="754" height="24" rx="8" fill="#ffffff" fill-opacity="0.035"/>
 <rect x="196" y="328" width="39.18" height="24" rx="8" fill="url(#bar)"/>
@@ -132,5 +132,5 @@
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">TOTAL CENSUS</text>
 <text x="14" y="42" fill="#b45309" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">3.3M lines</text>
 </g>
-<text x="30" y="748" fill="#64748b" font-size="11" font-family="Inter,'Segoe UI',system-ui,sans-serif">Bar length is non-blank tracked source lines per repository · generated 02 Dec 2026, 11:25</text>
+<text x="30" y="748" fill="#64748b" font-size="11" font-family="Inter,'Segoe UI',system-ui,sans-serif">Bar length is non-blank tracked source lines per repository · generated 02 Dec 2026, 22:59</text>
 </svg>
