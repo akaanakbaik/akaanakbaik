@@ -18,19 +18,19 @@
 <rect x="30" y="80" width="840" height="3.5" rx="1.75" fill="url(#titleLine)"/>
 
 <text x="240" y="246" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="700" letter-spacing="1.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">CODE BYTES</text>
-<text x="240" y="276" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="900" font-family="Inter,'Segoe UI',system-ui,sans-serif">52.5M</text>
+<text x="240" y="276" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="900" font-family="Inter,'Segoe UI',system-ui,sans-serif">52.6M</text>
 <text x="240" y="298" text-anchor="middle" fill="#64748b" font-size="11" font-family="Inter,'Segoe UI',system-ui,sans-serif">across 42 languages</text>
-<path d="M 240.00 120.00 A 148 148 0 0 1 298.95 403.75 L 276.65 352.39 A 92 92 0 0 0 240.00 176.00 Z" fill="#f1e05a" stroke="#0b1020" stroke-width="2.5"/><path d="M 298.95 403.75 A 148 148 0 0 1 115.74 348.40 L 162.76 317.98 A 92 92 0 0 0 276.65 352.39 Z" fill="#3178c6" stroke="#0b1020" stroke-width="2.5"/><path d="M 115.74 348.40 A 148 148 0 0 1 93.52 246.86 L 148.94 254.86 A 92 92 0 0 0 162.76 317.98 Z" fill="#3572A5" stroke="#0b1020" stroke-width="2.5"/><path d="M 93.52 246.86 A 148 148 0 0 1 125.20 174.60 L 168.64 209.94 A 92 92 0 0 0 148.94 254.86 Z" fill="#A97BFF" stroke="#0b1020" stroke-width="2.5"/><path d="M 125.20 174.60 A 148 148 0 0 1 146.82 153.02 L 182.07 196.53 A 92 92 0 0 0 168.64 209.94 Z" fill="#563d7c" stroke="#0b1020" stroke-width="2.5"/><path d="M 146.82 153.02 A 148 148 0 0 1 162.93 141.65 L 192.09 189.46 A 92 92 0 0 0 182.07 196.53 Z" fill="#f34b7d" stroke="#0b1020" stroke-width="2.5"/><path d="M 162.93 141.65 A 148 148 0 0 1 179.81 132.79 L 202.59 183.95 A 92 92 0 0 0 192.09 189.46 Z" fill="#DA5B0B" stroke="#0b1020" stroke-width="2.5"/><path d="M 179.81 132.79 A 148 148 0 0 1 197.17 126.33 L 213.38 179.94 A 92 92 0 0 0 202.59 183.95 Z" fill="#e34c26" stroke="#0b1020" stroke-width="2.5"/><path d="M 197.17 126.33 A 148 148 0 0 1 213.32 122.42 L 223.42 177.51 A 92 92 0 0 0 213.38 179.94 Z" fill="#b07219" stroke="#0b1020" stroke-width="2.5"/><path d="M 213.32 122.42 A 148 148 0 0 1 221.15 121.21 L 228.28 176.75 A 92 92 0 0 0 223.42 177.51 Z" fill="#555555" stroke="#0b1020" stroke-width="2.5"/><path d="M 221.15 121.21 A 148 148 0 0 1 240.00 120.00 L 240.00 176.00 A 92 92 0 0 0 228.28 176.75 Z" fill="#8b93a7" stroke="#0b1020" stroke-width="2.5"/>
+<path d="M 240.00 120.00 A 148 148 0 0 1 299.62 403.46 L 277.06 352.21 A 92 92 0 0 0 240.00 176.00 Z" fill="#f1e05a" stroke="#0b1020" stroke-width="2.5"/><path d="M 299.62 403.46 A 148 148 0 0 1 115.43 347.92 L 162.57 317.68 A 92 92 0 0 0 277.06 352.21 Z" fill="#3178c6" stroke="#0b1020" stroke-width="2.5"/><path d="M 115.43 347.92 A 148 148 0 0 1 93.57 246.48 L 148.98 254.62 A 92 92 0 0 0 162.57 317.68 Z" fill="#3572A5" stroke="#0b1020" stroke-width="2.5"/><path d="M 93.57 246.48 A 148 148 0 0 1 125.34 174.41 L 168.73 209.83 A 92 92 0 0 0 148.98 254.62 Z" fill="#A97BFF" stroke="#0b1020" stroke-width="2.5"/><path d="M 125.34 174.41 A 148 148 0 0 1 146.96 152.91 L 182.16 196.45 A 92 92 0 0 0 168.73 209.83 Z" fill="#563d7c" stroke="#0b1020" stroke-width="2.5"/><path d="M 146.96 152.91 A 148 148 0 0 1 163.05 141.57 L 192.17 189.41 A 92 92 0 0 0 182.16 196.45 Z" fill="#f34b7d" stroke="#0b1020" stroke-width="2.5"/><path d="M 163.05 141.57 A 148 148 0 0 1 179.91 132.75 L 202.65 183.92 A 92 92 0 0 0 192.17 189.41 Z" fill="#DA5B0B" stroke="#0b1020" stroke-width="2.5"/><path d="M 179.91 132.75 A 148 148 0 0 1 197.25 126.31 L 213.42 179.92 A 92 92 0 0 0 202.65 183.92 Z" fill="#e34c26" stroke="#0b1020" stroke-width="2.5"/><path d="M 197.25 126.31 A 148 148 0 0 1 213.37 122.42 L 223.45 177.50 A 92 92 0 0 0 213.42 179.92 Z" fill="#b07219" stroke="#0b1020" stroke-width="2.5"/><path d="M 213.37 122.42 A 148 148 0 0 1 221.18 121.20 L 228.30 176.75 A 92 92 0 0 0 223.45 177.50 Z" fill="#555555" stroke="#0b1020" stroke-width="2.5"/><path d="M 221.18 121.20 A 148 148 0 0 1 240.00 120.00 L 240.00 176.00 A 92 92 0 0 0 228.30 176.75 Z" fill="#8b93a7" stroke="#0b1020" stroke-width="2.5"/>
 <g transform="translate(440 130)">
 <rect x="0" y="4" width="13" height="13" rx="3.5" fill="#f1e05a"/>
 <text x="21" y="15" fill="#e2e8f0" font-size="12.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">JavaScript</text>
-<text x="212" y="15" fill="#cbd5e1" font-size="12" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">43.5%</text>
+<text x="212" y="15" fill="#cbd5e1" font-size="12" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">43.4%</text>
 <text x="236" y="15" fill="#64748b" font-size="11" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">21.77 MB</text>
 </g><g transform="translate(440 159)">
 <rect x="0" y="4" width="13" height="13" rx="3.5" fill="#3178c6"/>
 <text x="21" y="15" fill="#e2e8f0" font-size="12.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">TypeScript</text>
-<text x="212" y="15" fill="#cbd5e1" font-size="12" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">22.4%</text>
-<text x="236" y="15" fill="#64748b" font-size="11" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">11.21 MB</text>
+<text x="212" y="15" fill="#cbd5e1" font-size="12" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">22.5%</text>
+<text x="236" y="15" fill="#64748b" font-size="11" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">11.30 MB</text>
 </g><g transform="translate(440 188)">
 <rect x="0" y="4" width="13" height="13" rx="3.5" fill="#3572A5"/>
 <text x="21" y="15" fill="#e2e8f0" font-size="12.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">Python</text>
@@ -55,7 +55,7 @@
 <g transform="translate(700 130)">
 <rect x="0" y="4" width="13" height="13" rx="3.5" fill="#DA5B0B"/>
 <text x="21" y="15" fill="#e2e8f0" font-size="12.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">Jupyter Notebook</text>
-<text x="212" y="15" fill="#cbd5e1" font-size="12" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">2.1%</text>
+<text x="212" y="15" fill="#cbd5e1" font-size="12" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">2.0%</text>
 <text x="236" y="15" fill="#64748b" font-size="11" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,sans-serif">1.03 MB</text>
 </g><g transform="translate(700 159)">
 <rect x="0" y="4" width="13" height="13" rx="3.5" fill="#e34c26"/>
@@ -85,7 +85,7 @@
 </g><g transform="translate(208 436)">
 <rect width="122" height="54" rx="12" fill="#0d1322" stroke="#764ba2" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">HHI ×10⁴</text>
-<text x="14" y="42" fill="#764ba2" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">2623.9</text>
+<text x="14" y="42" fill="#764ba2" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">2622.6</text>
 </g><g transform="translate(340 436)">
 <rect width="122" height="54" rx="12" fill="#0d1322" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">GINI COEF.</text>
