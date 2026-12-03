@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-02T16:01:02.976Z",
+  "verifiedAt": "2026-12-03T04:59:36.926Z",
   "repositories": 116,
   "scannedFiles": 18358,
   "excludedFiles": 2,
@@ -9,8 +9,8 @@
     "files": 18356,
     "lines": 3524178,
     "codeLines": 3275469,
-    "chars": 149609919,
-    "nonWsChars": 113743992,
-    "bytes": 151084321
+    "chars": 149609915,
+    "nonWsChars": 113743988,
+    "bytes": 151084317
   }
 }

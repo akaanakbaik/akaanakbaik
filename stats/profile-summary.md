@@ -1,6 +1,6 @@
 # Profile Metrics Summary
 
-Generated: 02 Dec 2026, 22:59
+Generated: 03 Dec 2026, 11:58
 
 ## Account
 
@@ -17,7 +17,7 @@ Generated: 02 Dec 2026, 22:59
 | Total stars | 515 |
 | Total forks | 27 |
 | Total watchers | 13 |
-| Total repo size | 958.5 MB |
+| Total repo size | 1017.5 MB |
 | Top language | JavaScript |
 
 ## Code Totals (scanned from all repositories)
@@ -29,8 +29,8 @@ Generated: 02 Dec 2026, 22:59
 | Excluded source candidates | 2 |
 | Source lines (physical) | 3,524,178 |
 | Source lines (non-empty) | 3,275,469 |
-| Source characters (Unicode) | 149,609,919 |
-| Non-whitespace characters | 113,743,992 |
+| Source characters (Unicode) | 149,609,915 |
+| Non-whitespace characters | 113,743,988 |
 | Bytes scanned | 144.09 MB |
 
 ## Lines of Code per Language
@@ -38,7 +38,7 @@ Generated: 02 Dec 2026, 22:59
 | Language | Lines | Chars | Files |
 | --- | ---: | ---: | ---: |
 | JavaScript | 2,045,278 | 97,654,674 | 9,361 |
-| TypeScript | 814,867 | 34,394,803 | 5,657 |
+| TypeScript | 814,867 | 34,394,799 | 5,657 |
 | Python | 125,470 | 5,839,773 | 942 |
 | Kotlin | 89,564 | 4,514,728 | 512 |
 | CSS | 61,868 | 2,249,536 | 112 |
@@ -83,46 +83,46 @@ Generated: 02 Dec 2026, 22:59
 | Statistic | Value |
 | --- | ---: |
 | Distinct languages | 42 |
-| Shannon entropy | 2.503 bits (max 5.392) |
+| Shannon entropy | 2.502 bits (max 5.392) |
 | Redundancy | 53.6% |
-| Herfindahl-Hirschman Index | 2622.6 (×10⁴) |
-| Gini coefficient | 0.8968 |
-| CR₃ concentration | 77.32% |
-| CR₅ concentration | 89.18% |
+| Herfindahl-Hirschman Index | 2621.3 (×10⁴) |
+| Gini coefficient | 0.8969 |
+| CR₃ concentration | 77.36% |
+| CR₅ concentration | 89.20% |
 | Pareto 80% coverage | top 4 of 42 languages |
-| Top language share | 43.40% |
+| Top language share | 43.32% |
 | Geometric mean bytes | 6.4K |
-| Coefficient of variation | 3.165 |
+| Coefficient of variation | 3.164 |
 
 ## Activity & Streak
 
 | Metric | Value |
 | --- | ---: |
-| Current streak | 4 days |
+| Current streak | 5 days |
 | Longest streak | 80 days |
-| Active days (365d) | 211 |
-| Total contributions (365d) | 4060 |
-| Total commits | 3,273 |
+| Active days (365d) | 212 |
+| Total contributions (365d) | 4063 |
+| Total commits | 3,274 |
 | Pull requests | 52 |
 | Issues | 15 |
 | PR reviews | 0 |
-| Repos contributed | 4 |
+| Repos contributed | 3 |
 | Peak coding hour | 23:00 WIB |
 | Circular mean hour | 20.3:00 |
 | Busiest weekday | Sun |
-| Commits sampled | 3,493 |
+| Commits sampled | 3,494 |
 
 ## Language Bytes
 
 | Language | Repos | Bytes | Share |
 | --- | ---: | ---: | ---: |
-| JavaScript | 71 | 22826619 | 43.40% |
-| TypeScript | 31 | 11843781 | 22.52% |
-| Python | 16 | 5996194 | 11.40% |
-| Kotlin | 4 | 4508854 | 8.57% |
+| JavaScript | 71 | 22826619 | 43.32% |
+| TypeScript | 31 | 11939564 | 22.66% |
+| Python | 16 | 5996194 | 11.38% |
+| Kotlin | 4 | 4508854 | 8.56% |
 | CSS | 52 | 1727531 | 3.28% |
-| C++ | 9 | 1114294 | 2.12% |
-| Jupyter Notebook | 1 | 1077015 | 2.05% |
+| C++ | 9 | 1114294 | 2.11% |
+| Jupyter Notebook | 1 | 1077015 | 2.04% |
 | HTML | 52 | 1046445 | 1.99% |
 | Java | 7 | 938571 | 1.78% |
 | C | 7 | 447195 | 0.85% |
