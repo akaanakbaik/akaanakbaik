@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "04 Dec 2026, 03:28",
+  "generatedAt": "04 Dec 2026, 12:55",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.03 GB",
-  "totalSizeKb": 1081447,
+  "totalSizeKb": 1081456,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2396,7 +2396,7 @@
     "peakHour": 23,
     "peakWeekday": "Sun",
     "circularMean": 20.305780842961695,
-    "circularStd": 6.285788134560172,
+    "circularStd": 6.28578813456017,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2458,8 +2458,8 @@
   "codingAge": {
     "years": 2,
     "months": 4,
-    "days": 0,
-    "totalDays": 852,
+    "days": 1,
+    "totalDays": 853,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
   },
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 28,
+      "daysSincePush": 29,
       "commits": 171,
-      "score": 9.90152625167801,
+      "score": 9.877933790662883,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.536750332785653,
-      "scorePct": 88.04110826525844
+      "recency": 0.5249541022780896,
+      "scorePct": 87.83133187708549
     },
     {
       "name": "portofoliov2",
@@ -2526,15 +2526,15 @@
       "pullRequests": 1,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "commits": 80,
-      "score": 8.558333537477155,
+      "score": 8.514379282446356,
       "stars": 4,
       "forks": 1,
       "watchers": 0,
       "prs": 1,
-      "recency": 1,
-      "scorePct": 76.09788131557248
+      "recency": 0.9780228724846005,
+      "scorePct": 75.70705456548134
     },
     {
       "name": "web-docs-pterodacty-gateway",
@@ -2544,15 +2544,15 @@
       "pullRequests": 6,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 22,
+      "daysSincePush": 23,
       "commits": 77,
-      "score": 7.359222261959297,
+      "score": 7.332264789077324,
       "stars": 2,
       "forks": 0,
       "watchers": 0,
       "prs": 6,
-      "recency": 0.613307468482495,
-      "scorePct": 65.43577903491966
+      "recency": 0.5998287320415084,
+      "scorePct": 65.19608207020603
     }
   ]
 }
