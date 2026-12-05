@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "05 Dec 2026, 11:20",
+  "generatedAt": "05 Dec 2026, 21:19",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.08 GB",
-  "totalSizeKb": 1132915,
+  "totalSizeKb": 1132951,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 29,
+      "daysSincePush": 30,
       "commits": 171,
-      "score": 9.877933790662883,
+      "score": 9.85485982417189,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.5249541022780896,
-      "scorePct": 87.83133187708549
+      "recency": 0.513417119032592,
+      "scorePct": 87.62616577134514
     },
     {
       "name": "portofoliov2",
@@ -2508,15 +2508,15 @@
       "pullRequests": 2,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 35,
+      "daysSincePush": 36,
       "commits": 142,
-      "score": 8.69627196635625,
+      "score": 8.676078246518838,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 2,
-      "recency": 0.4594258240359266,
-      "scorePct": 77.3243843659306
+      "recency": 0.44932896411722156,
+      "scorePct": 77.14482846421468
     },
     {
       "name": "dastermv2",
@@ -2544,15 +2544,15 @@
       "pullRequests": 6,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 23,
+      "daysSincePush": 24,
       "commits": 77,
-      "score": 7.332264789077324,
+      "score": 7.305899764014371,
       "stars": 2,
       "forks": 0,
       "watchers": 0,
       "prs": 6,
-      "recency": 0.5998287320415084,
-      "scorePct": 65.19608207020603
+      "recency": 0.5866462195100318,
+      "scorePct": 64.96165295625096
     }
   ]
 }
