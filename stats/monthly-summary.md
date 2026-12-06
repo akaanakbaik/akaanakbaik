@@ -10,8 +10,6 @@ Repo paling sibuk bulan ini: SakuSains (32), web-docs-pterodacty-gateway (13).
 
 Bahasa yang paling sering kupakai: TypeScript ×2.
 
-Selain itu aku juga membuka 3 pull request — terus berkontribusi dan berkolaborasi.
-
 Kesimpulan: bulan yang santai — waktu untuk recharge dan mulai proyek baru. Terus ngoding, tetap semangat! 🚀
 
 
@@ -29,5 +27,5 @@ Kesimpulan: bulan yang santai — waktu untuk recharge dan mulai proyek baru. Te
 | Jam puncak | 17:00 WIB |
 | Streak aktif | 0 hari |
 | Repo tersibuk | SakuSains (32), web-docs-pterodacty-gateway (13) |
-| Pull request dibuka | 3 |
+| Pull request dibuka | 0 |
 | Issue dibuka | 0 |
