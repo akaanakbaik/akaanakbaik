@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "07 Dec 2026, 04:50",
+  "generatedAt": "07 Dec 2026, 08:47",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.08 GB",
-  "totalSizeKb": 1137622,
+  "totalSizeKb": 1137647,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2149,19 +2149,19 @@
     "pullRequests": 52,
     "issues": 15,
     "reposContributed": 3,
-    "totalCommitContributions": 3289,
+    "totalCommitContributions": 3258,
     "totalIssueContributions": 4,
     "totalPRContributions": 19,
     "totalPRReviews": 0,
-    "totalRepositoryContributions": 55,
-    "totalContributions": 4083
+    "totalRepositoryContributions": 52,
+    "totalContributions": 4049
   },
   "streak": {
     "currentStreak": 8,
     "longest": 80,
     "lastActiveDate": "2026-12-06",
     "activeDays": 210,
-    "totalContributions": 4083
+    "totalContributions": 4049
   },
   "commitHours": {
     "sampled": 3509,
@@ -2395,7 +2395,7 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.302173569078768,
+    "circularMean": 20.30217356907877,
     "circularStd": 6.270152977378628,
     "activeHours": 24,
     "reposWithCommits": 90,
@@ -2458,7 +2458,7 @@
   "codingAge": {
     "years": 2,
     "months": 4,
-    "days": 3,
+    "days": 4,
     "totalDays": 855,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
