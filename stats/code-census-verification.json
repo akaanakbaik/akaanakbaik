@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-07T03:27:52.170Z",
+  "verifiedAt": "2026-12-07T15:14:59.695Z",
   "repositories": 116,
-  "scannedFiles": 18402,
+  "scannedFiles": 18446,
   "excludedFiles": 2,
   "policy": "all tracked regular source files; Unicode code points; notebook code cells; no file-size limit; dependencies and generated source included when tracked",
   "totals": {
-    "files": 18400,
-    "lines": 3530753,
-    "codeLines": 3281600,
-    "chars": 149809949,
-    "nonWsChars": 113874770,
-    "bytes": 151284367
+    "files": 18444,
+    "lines": 3536788,
+    "codeLines": 3287216,
+    "chars": 149989700,
+    "nonWsChars": 113993369,
+    "bytes": 151464118
   }
 }
