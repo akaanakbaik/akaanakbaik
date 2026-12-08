@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "08 Dec 2026, 11:22",
+  "generatedAt": "08 Dec 2026, 13:41",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1174654,
+  "totalSizeKb": 1174687,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2395,7 +2395,7 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.283875529729595,
+    "circularMean": 20.2838755297296,
     "circularStd": 6.253795194146744,
     "activeHours": 24,
     "reposWithCommits": 90,
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 32,
+      "daysSincePush": 33,
       "commits": 171,
-      "score": 9.810222045111015,
+      "score": 9.788636188286304,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.4910982295021551,
-      "scorePct": 87.22926135084198
+      "recency": 0.4803053010897994,
+      "scorePct": 87.03732702583015
     },
     {
       "name": "portofoliov2",
@@ -2526,15 +2526,15 @@
       "pullRequests": 1,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 1,
+      "daysSincePush": 0,
       "commits": 80,
-      "score": 8.514379282446356,
+      "score": 8.558333537477155,
       "stars": 4,
       "forks": 1,
       "watchers": 0,
       "prs": 1,
-      "recency": 0.9780228724846005,
-      "scorePct": 75.70705456548134
+      "recency": 1,
+      "scorePct": 76.09788131557248
     },
     {
       "name": "web-docs-pterodacty-gateway",
@@ -2544,15 +2544,15 @@
       "pullRequests": 6,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 26,
+      "daysSincePush": 27,
       "commits": 77,
-      "score": 7.254895262289287,
+      "score": 7.23023059718236,
       "stars": 2,
       "forks": 0,
       "watchers": 0,
       "prs": 6,
-      "recency": 0.5611439686474896,
-      "scorePct": 64.50813773604612
+      "recency": 0.5488116360940265,
+      "scorePct": 64.2888276624464
     }
   ]
 }
