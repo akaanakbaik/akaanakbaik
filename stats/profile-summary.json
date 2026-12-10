@@ -1,19 +1,19 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "09 Dec 2026, 23:35",
+  "generatedAt": "10 Dec 2026, 13:50",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
   "archivedRepos": 0,
   "activeRepos90d": 36,
-  "followers": 96,
+  "followers": 95,
   "following": 75,
   "publicGists": 0,
   "totalStars": 515,
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1174812,
+  "totalSizeKb": 1174815,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2458,8 +2458,8 @@
   "codingAge": {
     "years": 2,
     "months": 4,
-    "days": 6,
-    "totalDays": 858,
+    "days": 7,
+    "totalDays": 859,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
   },
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 34,
+      "daysSincePush": 35,
       "commits": 171,
-      "score": 9.767524726589558,
+      "score": 9.746877234178559,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.46974957024142655,
-      "scorePct": 86.84961086595368
+      "recency": 0.4594258240359266,
+      "scorePct": 86.66602016805952
     },
     {
       "name": "portofoliov2",
@@ -2537,22 +2537,22 @@
       "scorePct": 76.09788131557248
     },
     {
-      "name": "web-docs-pterodacty-gateway",
-      "url": "https://github.com/akaanakbaik/web-docs-pterodacty-gateway",
+      "name": "kaai-code-snipcets",
+      "url": "https://github.com/akaanakbaik/kaai-code-snipcets",
       "language": "TypeScript",
       "watchersTotal": 0,
-      "pullRequests": 6,
+      "pullRequests": 0,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 28,
-      "commits": 77,
-      "score": 7.206107990565613,
-      "stars": 2,
-      "forks": 0,
+      "daysSincePush": 86,
+      "commits": 101,
+      "score": 7.192561383056956,
+      "stars": 5,
+      "forks": 2,
       "watchers": 0,
-      "prs": 6,
-      "recency": 0.536750332785653,
-      "scorePct": 64.07433739429956
+      "prs": 0,
+      "recency": 0.14791594420637935,
+      "scorePct": 63.953885424776736
     }
   ]
 }
