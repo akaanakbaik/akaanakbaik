@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "11 Dec 2026, 17:00",
+  "generatedAt": "11 Dec 2026, 21:59",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1173886,
+  "totalSizeKb": 1173889,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2508,15 +2508,15 @@
       "pullRequests": 2,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 41,
+      "daysSincePush": 42,
       "commits": 142,
-      "score": 8.581574764835521,
+      "score": 8.563901760021592,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 2,
-      "recency": 0.40207722327556306,
-      "scorePct": 76.30453464982271
+      "recency": 0.39324072086859824,
+      "scorePct": 76.14739211536426
     },
     {
       "name": "dastermv2",
