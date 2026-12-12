@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "11 Dec 2026, 21:59",
+  "generatedAt": "12 Dec 2026, 14:41",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1173889,
+  "totalSizeKb": 1173913,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2395,8 +2395,8 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.283875529729595,
-    "circularStd": 6.253795194146745,
+    "circularMean": 20.2838755297296,
+    "circularStd": 6.253795194146744,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2458,8 +2458,8 @@
   "codingAge": {
     "years": 2,
     "months": 4,
-    "days": 8,
-    "totalDays": 860,
+    "days": 9,
+    "totalDays": 861,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
   },
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 36,
+      "daysSincePush": 37,
       "commits": 171,
-      "score": 9.726683514341147,
+      "score": 9.706933594459615,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.44932896411722156,
-      "scorePct": 86.4864642663436
+      "recency": 0.4394540041764551,
+      "scorePct": 86.31085448757587
     },
     {
       "name": "portofoliov2",
@@ -2544,15 +2544,15 @@
       "pullRequests": 0,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 87,
+      "daysSincePush": 88,
       "commits": 101,
-      "score": 7.186059847922188,
+      "score": 7.179701197854121,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 0,
-      "recency": 0.14466517663899506,
-      "scorePct": 63.89607591701589
+      "recency": 0.1414858516049621,
+      "scorePct": 63.83953689617871
     }
   ]
 }
