@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "12 Dec 2026, 17:27",
+  "generatedAt": "13 Dec 2026, 07:04",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1173934,
+  "totalSizeKb": 1173971,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2160,7 +2160,7 @@
     "currentStreak": 0,
     "longest": 80,
     "lastActiveDate": "2026-12-07",
-    "activeDays": 211,
+    "activeDays": 207,
     "totalContributions": 4061
   },
   "commitHours": {
@@ -2395,8 +2395,8 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.283875529729595,
-    "circularStd": 6.253795194146744,
+    "circularMean": 20.2838755297296,
+    "circularStd": 6.253795194146743,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2458,7 +2458,7 @@
   "codingAge": {
     "years": 2,
     "months": 4,
-    "days": 9,
+    "days": 10,
     "totalDays": 861,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
@@ -2472,14 +2472,14 @@
       "pullRequests": 3,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "commits": 806,
-      "score": 11.246480702907295,
+      "score": 11.202526447876496,
       "stars": 6,
       "forks": 0,
       "watchers": 1,
       "prs": 3,
-      "recency": 1,
+      "recency": 0.9780228724846005,
       "scorePct": 100
     },
     {
@@ -2498,25 +2498,7 @@
       "watchers": 0,
       "prs": 22,
       "recency": 0.4394540041764551,
-      "scorePct": 86.31085448757587
-    },
-    {
-      "name": "portofoliov2",
-      "url": "https://github.com/akaanakbaik/portofoliov2",
-      "language": "TypeScript",
-      "watchersTotal": 0,
-      "pullRequests": 2,
-      "issues": 0,
-      "discussions": 0,
-      "daysSincePush": 42,
-      "commits": 142,
-      "score": 8.563901760021592,
-      "stars": 5,
-      "forks": 2,
-      "watchers": 0,
-      "prs": 2,
-      "recency": 0.39324072086859824,
-      "scorePct": 76.14739211536426
+      "scorePct": 86.64950392774678
     },
     {
       "name": "dastermv2",
@@ -2534,7 +2516,25 @@
       "watchers": 0,
       "prs": 1,
       "recency": 1,
-      "scorePct": 76.09788131557248
+      "scorePct": 76.39645911391209
+    },
+    {
+      "name": "portofoliov2",
+      "url": "https://github.com/akaanakbaik/portofoliov2",
+      "language": "TypeScript",
+      "watchersTotal": 0,
+      "pullRequests": 2,
+      "issues": 0,
+      "discussions": 0,
+      "daysSincePush": 43,
+      "commits": 142,
+      "score": 8.546617157088038,
+      "stars": 5,
+      "forks": 2,
+      "watchers": 0,
+      "prs": 2,
+      "recency": 0.3845984194018215,
+      "scorePct": 76.29187216699765
     },
     {
       "name": "kaai-code-snipcets",
@@ -2552,7 +2552,7 @@
       "watchers": 0,
       "prs": 0,
       "recency": 0.1414858516049621,
-      "scorePct": 63.83953689617871
+      "scorePct": 64.09001782999651
     }
   ]
 }
