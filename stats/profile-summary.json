@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "13 Dec 2026, 07:04",
+  "generatedAt": "13 Dec 2026, 15:24",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1173971,
+  "totalSizeKb": 1174019,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2395,8 +2395,8 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.2838755297296,
-    "circularStd": 6.253795194146743,
+    "circularMean": 20.283875529729595,
+    "circularStd": 6.253795194146744,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2459,7 +2459,7 @@
     "years": 2,
     "months": 4,
     "days": 10,
-    "totalDays": 861,
+    "totalDays": 862,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
   },
@@ -2472,14 +2472,14 @@
       "pullRequests": 3,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 1,
+      "daysSincePush": 0,
       "commits": 806,
-      "score": 11.202526447876496,
+      "score": 11.246480702907295,
       "stars": 6,
       "forks": 0,
       "watchers": 1,
       "prs": 3,
-      "recency": 0.9780228724846005,
+      "recency": 1,
       "scorePct": 100
     },
     {
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 37,
+      "daysSincePush": 38,
       "commits": 171,
-      "score": 9.706933594459615,
+      "score": 9.687617721085736,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.4394540041764551,
-      "scorePct": 86.64950392774678
+      "recency": 0.42979606748951626,
+      "scorePct": 86.13910410730904
     },
     {
       "name": "dastermv2",
@@ -2516,7 +2516,7 @@
       "watchers": 0,
       "prs": 1,
       "recency": 1,
-      "scorePct": 76.39645911391209
+      "scorePct": 76.09788131557248
     },
     {
       "name": "portofoliov2",
@@ -2534,7 +2534,7 @@
       "watchers": 0,
       "prs": 2,
       "recency": 0.3845984194018215,
-      "scorePct": 76.29187216699765
+      "scorePct": 75.99370312242368
     },
     {
       "name": "kaai-code-snipcets",
@@ -2544,15 +2544,15 @@
       "pullRequests": 0,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 88,
+      "daysSincePush": 89,
       "commits": 101,
-      "score": 7.179701197854121,
+      "score": 7.173482292649427,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 0,
-      "recency": 0.1414858516049621,
-      "scorePct": 64.09001782999651
+      "recency": 0.13837639900261495,
+      "scorePct": 63.78424044061207
     }
   ]
 }
