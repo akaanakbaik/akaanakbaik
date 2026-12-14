@@ -1,17 +1,12 @@
 {
-  "generatedAt": "13 Dec 2026, 20:23",
-  "total10": 23,
-  "average10": 2.3,
+  "generatedAt": "14 Dec 2026, 12:01",
+  "total10": 16,
+  "average10": 1.6,
   "best": {
     "count": 12,
     "label": "07 Dec 2026"
   },
   "days": [
-    {
-      "date": "2026-12-04",
-      "count": 7,
-      "commits": 7
-    },
     {
       "date": "2026-12-05",
       "count": 0,
@@ -54,6 +49,11 @@
     },
     {
       "date": "2026-12-13",
+      "count": 0,
+      "commits": 0
+    },
+    {
+      "date": "2026-12-14",
       "count": 0,
       "commits": 0
     }

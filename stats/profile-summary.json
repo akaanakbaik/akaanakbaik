@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "13 Dec 2026, 20:23",
+  "generatedAt": "14 Dec 2026, 12:01",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1174040,
+  "totalSizeKb": 1174074,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2149,19 +2149,19 @@
     "pullRequests": 52,
     "issues": 15,
     "reposContributed": 3,
-    "totalCommitContributions": 3270,
+    "totalCommitContributions": 3235,
     "totalIssueContributions": 4,
     "totalPRContributions": 19,
     "totalPRReviews": 0,
-    "totalRepositoryContributions": 52,
-    "totalContributions": 4061
+    "totalRepositoryContributions": 51,
+    "totalContributions": 4025
   },
   "streak": {
     "currentStreak": 0,
     "longest": 80,
     "lastActiveDate": "2026-12-07",
     "activeDays": 207,
-    "totalContributions": 4061
+    "totalContributions": 4025
   },
   "commitHours": {
     "sampled": 3521,
@@ -2396,7 +2396,7 @@
     "peakHour": 23,
     "peakWeekday": "Sun",
     "circularMean": 20.283875529729595,
-    "circularStd": 6.253795194146745,
+    "circularStd": 6.253795194146744,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2458,8 +2458,8 @@
   "codingAge": {
     "years": 2,
     "months": 4,
-    "days": 10,
-    "totalDays": 862,
+    "days": 11,
+    "totalDays": 863,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
   },
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 38,
+      "daysSincePush": 39,
       "commits": 171,
-      "score": 9.687617721085736,
+      "score": 9.668726355124068,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.42979606748951626,
-      "scorePct": 86.13910410730904
+      "recency": 0.4203503845086819,
+      "scorePct": 85.97112830705017
     },
     {
       "name": "dastermv2",
