@@ -1,19 +1,19 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "14 Dec 2026, 15:56",
+  "generatedAt": "15 Dec 2026, 05:31",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
   "archivedRepos": 0,
-  "activeRepos90d": 36,
-  "followers": 95,
-  "following": 75,
+  "activeRepos90d": 18,
+  "followers": 96,
+  "following": 74,
   "publicGists": 0,
   "totalStars": 515,
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1174106,
+  "totalSizeKb": 1174143,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2396,7 +2396,7 @@
     "peakHour": 23,
     "peakWeekday": "Sun",
     "circularMean": 20.283875529729595,
-    "circularStd": 6.253795194146745,
+    "circularStd": 6.253795194146744,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2472,14 +2472,14 @@
       "pullRequests": 3,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "commits": 806,
-      "score": 11.246480702907295,
+      "score": 11.202526447876496,
       "stars": 6,
       "forks": 0,
       "watchers": 1,
       "prs": 3,
-      "recency": 1,
+      "recency": 0.9780228724846005,
       "scorePct": 100
     },
     {
@@ -2498,7 +2498,7 @@
       "watchers": 0,
       "prs": 22,
       "recency": 0.4203503845086819,
-      "scorePct": 85.97112830705017
+      "scorePct": 86.30844479690411
     },
     {
       "name": "dastermv2",
@@ -2516,7 +2516,7 @@
       "watchers": 0,
       "prs": 1,
       "recency": 1,
-      "scorePct": 76.09788131557248
+      "scorePct": 76.39645911391209
     },
     {
       "name": "portofoliov2",
@@ -2526,15 +2526,15 @@
       "pullRequests": 2,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 44,
+      "daysSincePush": 45,
       "commits": 142,
-      "score": 8.529712420077209,
+      "score": 8.513179200627281,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 2,
-      "recency": 0.3761460508964066,
-      "scorePct": 75.84339177207869
+      "recency": 0.36787944117144233,
+      "scorePct": 75.99338631546819
     },
     {
       "name": "kaai-code-snipcets",
@@ -2552,7 +2552,7 @@
       "watchers": 0,
       "prs": 0,
       "recency": 0.1353352832366127,
-      "scorePct": 63.730159242300566
+      "scorePct": 63.98021102173828
     }
   ]
 }
