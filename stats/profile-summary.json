@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "20 Dec 2026, 15:04",
+  "generatedAt": "20 Dec 2026, 21:30",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1173987,
+  "totalSizeKb": 1173990,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2396,7 +2396,7 @@
     "peakHour": 23,
     "peakWeekday": "Sun",
     "circularMean": 20.283875529729595,
-    "circularStd": 6.253795194146744,
+    "circularStd": 6.253795194146745,
     "activeHours": 24,
     "reposWithCommits": 90,
     "topCommitRepos": [
@@ -2526,15 +2526,15 @@
       "pullRequests": 2,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 50,
+      "daysSincePush": 51,
       "commits": 142,
-      "score": 8.435806293900207,
+      "score": 8.421336861359748,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 2,
-      "recency": 0.32919298780790557,
-      "scorePct": 75.00840944598332
+      "recency": 0.3219582715376759,
+      "scorePct": 74.87975202040558
     },
     {
       "name": "domkuv2",
@@ -2544,15 +2544,15 @@
       "pullRequests": 13,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 396,
+      "daysSincePush": 397,
       "commits": 72,
-      "score": 7.156196116137778,
+      "score": 7.156189490777754,
       "stars": 5,
       "forks": 0,
       "watchers": 0,
       "prs": 13,
-      "recency": 0.0001507330750954765,
-      "scorePct": 63.63053745593367
+      "recency": 0.00014742039508331494,
+      "scorePct": 63.63047854541579
     }
   ]
 }
