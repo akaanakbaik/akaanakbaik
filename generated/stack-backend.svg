@@ -55,8 +55,8 @@
 </g><g transform="translate(730 200)">
 <rect width="140" height="31" rx="15.5" fill="#14b8a6"/>
 <text x="70" y="20" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">Socket.io · 3</text>
-</g><g transform="translate(588 200)">
-<rect width="132" height="31" rx="15.5" fill="#ec4899"/>
-<text x="66" y="20" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">Postgres · 2</text>
+</g><g transform="translate(572 200)">
+<rect width="148" height="31" rx="15.5" fill="#ec4899"/>
+<text x="74" y="20" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">Playwright · 2</text>
 </g>
 </svg>

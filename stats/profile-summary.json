@@ -1,11 +1,11 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "26 Dec 2026, 23:20",
+  "generatedAt": "27 Dec 2026, 03:51",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
   "archivedRepos": 0,
-  "activeRepos90d": 18,
+  "activeRepos90d": 19,
   "followers": 96,
   "following": 73,
   "publicGists": 0,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1174752,
+  "totalSizeKb": 1176845,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -22,28 +22,28 @@
   "recentRepo": "SakuSains",
   "largestRepo": "Hacktoberfest2025-3",
   "languageDistribution": {
-    "totalBytes": 53069325,
+    "totalBytes": 53249699,
     "languagesCount": 42,
-    "entropy": 2.499331359277098,
+    "entropy": 2.495515300657159,
     "entropyMax": 5.392317422778761,
-    "redundancy": 0.5365014402306557,
-    "hhi": 2616.5853776641784,
-    "gini": 0.8970808551339395,
-    "cr3": 77.52534632765726,
-    "cr5": 89.27673943469226,
+    "redundancy": 0.5372091245750192,
+    "hhi": 2626.8860601210718,
+    "gini": 0.8973181644964165,
+    "cr3": 77.59024891389527,
+    "cr5": 89.31141000440209,
     "pareto80": {
       "count": 4,
       "totalCount": 42,
-      "share": 0.8602150489006597
+      "share": 0.860576282318516
     },
-    "topShare": 43.01283085850442,
-    "geomeanBytes": 6365.590862095539,
+    "topShare": 43.19068169756227,
+    "geomeanBytes": 6367.683674525153,
     "medianBytes": 4632.5,
-    "cv": 3.1606421161196905,
+    "cv": 3.1674787217136133,
     "byBytes": [
       {
         "name": "JavaScript",
-        "bytes": 22826619,
+        "bytes": 22998908,
         "repos": 71
       },
       {
@@ -53,7 +53,7 @@
       },
       {
         "name": "Python",
-        "bytes": 5996194,
+        "bytes": 5998301,
         "repos": 16
       },
       {
@@ -63,7 +63,7 @@
       },
       {
         "name": "CSS",
-        "bytes": 1727531,
+        "bytes": 1732629,
         "repos": 52
       },
       {
@@ -98,7 +98,7 @@
       },
       {
         "name": "Shell",
-        "bytes": 294007,
+        "bytes": 294887,
         "repos": 26
       },
       {
@@ -425,14 +425,14 @@
   },
   "codeTotals": {
     "totals": {
-      "files": 18444,
-      "lines": 3536788,
-      "codeLines": 3287216,
-      "chars": 149989700,
-      "nonWsChars": 113993369,
-      "bytes": 151464118
+      "files": 18460,
+      "lines": 3541661,
+      "codeLines": 3291809,
+      "chars": 150170072,
+      "nonWsChars": 114131596,
+      "bytes": 151644492
     },
-    "scannedFiles": 18446,
+    "scannedFiles": 18462,
     "excludedFiles": 2,
     "exclusionSamples": [
       {
@@ -450,11 +450,11 @@
     "perLang": [
       {
         "name": "JavaScript",
-        "files": 9361,
-        "lines": 2169294,
-        "codeLines": 2045278,
-        "chars": 97654674,
-        "bytes": 97977942
+        "files": 9375,
+        "lines": 2173846,
+        "codeLines": 2049563,
+        "chars": 97826957,
+        "bytes": 98150231
       },
       {
         "name": "TypeScript",
@@ -467,10 +467,10 @@
       {
         "name": "Python",
         "files": 942,
-        "lines": 147314,
-        "codeLines": 125470,
-        "chars": 5839773,
-        "bytes": 5855418
+        "lines": 147376,
+        "codeLines": 125522,
+        "chars": 5841880,
+        "bytes": 5857525
       },
       {
         "name": "Kotlin",
@@ -483,10 +483,10 @@
       {
         "name": "CSS",
         "files": 112,
-        "lines": 66224,
-        "codeLines": 61868,
-        "chars": 2249536,
-        "bytes": 2255721
+        "lines": 66459,
+        "codeLines": 62102,
+        "chars": 2254636,
+        "bytes": 2260819
       },
       {
         "name": "C++",
@@ -509,7 +509,7 @@
         "files": 143,
         "lines": 25023,
         "codeLines": 23053,
-        "chars": 1123363,
+        "chars": 1123365,
         "bytes": 1124700
       },
       {
@@ -530,11 +530,11 @@
       },
       {
         "name": "Shell",
-        "files": 75,
-        "lines": 8264,
-        "codeLines": 7284,
-        "chars": 270814,
-        "bytes": 282692
+        "files": 77,
+        "lines": 8288,
+        "codeLines": 7306,
+        "chars": 271694,
+        "bytes": 283572
       },
       {
         "name": "Protocol Buffer",
@@ -871,6 +871,16 @@
         "topLanguage": "TypeScript"
       },
       {
+        "repo": "zyhuka-apiv2",
+        "files": 45,
+        "lines": 36770,
+        "codeLines": 36450,
+        "chars": 1146060,
+        "nonWsChars": 755304,
+        "bytes": 1146111,
+        "topLanguage": "JavaScript"
+      },
+      {
         "repo": "Hacktoberfest2025-Open-source-",
         "files": 520,
         "lines": 39134,
@@ -879,16 +889,6 @@
         "nonWsChars": 662784,
         "bytes": 2036895,
         "topLanguage": "C++"
-      },
-      {
-        "repo": "zyhuka-apiv2",
-        "files": 30,
-        "lines": 31962,
-        "codeLines": 31912,
-        "chars": 967878,
-        "nonWsChars": 618831,
-        "bytes": 967927,
-        "topLanguage": "JavaScript"
       },
       {
         "repo": "coding-agent-template",
@@ -1212,12 +1212,12 @@
       },
       {
         "repo": "backend-ytdl-kaai",
-        "files": 27,
-        "lines": 2524,
-        "codeLines": 2152,
-        "chars": 95665,
-        "nonWsChars": 72160,
-        "bytes": 96865,
+        "files": 28,
+        "lines": 2589,
+        "codeLines": 2207,
+        "chars": 97855,
+        "nonWsChars": 73914,
+        "bytes": 99055,
         "topLanguage": "Python"
       },
       {
@@ -2032,6 +2032,10 @@
       "count": 3
     },
     {
+      "name": "Playwright",
+      "count": 2
+    },
+    {
       "name": "Postgres",
       "count": 2
     },
@@ -2057,10 +2061,6 @@
     },
     {
       "name": "MySQL",
-      "count": 1
-    },
-    {
-      "name": "Playwright",
       "count": 1
     },
     {
@@ -2149,22 +2149,22 @@
     "pullRequests": 52,
     "issues": 15,
     "reposContributed": 3,
-    "totalCommitContributions": 3232,
+    "totalCommitContributions": 3234,
     "totalIssueContributions": 4,
     "totalPRContributions": 19,
     "totalPRReviews": 0,
     "totalRepositoryContributions": 51,
-    "totalContributions": 4029
+    "totalContributions": 4033
   },
   "streak": {
     "currentStreak": 1,
     "longest": 80,
     "lastActiveDate": "2026-12-26",
     "activeDays": 208,
-    "totalContributions": 4029
+    "totalContributions": 4033
   },
   "commitHours": {
-    "sampled": 3523,
+    "sampled": 3525,
     "hourCounts": [
       153,
       55,
@@ -2189,7 +2189,7 @@
       176,
       359,
       393,
-      397
+      399
     ],
     "weekdayCounts": [
       520,
@@ -2197,7 +2197,7 @@
       469,
       532,
       340,
-      568,
+      570,
       621
     ],
     "weekdayHourGrid": [
@@ -2355,7 +2355,7 @@
         30,
         93,
         50,
-        12
+        14
       ],
       [
         15,
@@ -2395,10 +2395,10 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.28541707161282,
-    "circularStd": 6.250150356703086,
+    "circularMean": 20.290803627544467,
+    "circularStd": 6.24764453984226,
     "activeHours": 24,
-    "reposWithCommits": 90,
+    "reposWithCommits": 91,
     "topCommitRepos": [
       {
         "repo": "akaanakbaik",
@@ -2421,35 +2421,35 @@
         "count": 125
       }
     ],
-    "latestDate": "2026-12-26T14:57:57Z",
+    "latestDate": "2026-12-26T16:28:50Z",
     "rhythm": {
       "label": "Night Owl",
       "emoji": "🦉",
-      "share": 0.3258586432018166,
+      "share": 0.3262411347517731,
       "buckets": [
         {
           "name": "Night Owl",
           "emoji": "🦉",
-          "count": 1148,
-          "pct": 32.58586432018166
+          "count": 1150,
+          "pct": 32.62411347517731
         },
         {
           "name": "Early Bird",
           "emoji": "🐦",
           "count": 520,
-          "pct": 14.760147601476014
+          "pct": 14.75177304964539
         },
         {
           "name": "Day Coder",
           "emoji": "☀️",
           "count": 861,
-          "pct": 24.43939824013625
+          "pct": 24.425531914893618
         },
         {
           "name": "Evening",
           "emoji": "🌆",
           "count": 994,
-          "pct": 28.214589838206074
+          "pct": 28.198581560283685
         }
       ],
       "peakHour": 23
