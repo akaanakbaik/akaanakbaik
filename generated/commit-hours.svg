@@ -90,8 +90,8 @@
 <rect x="823.76" y="283.00" width="23.15" height="133.00" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
 <text x="835.33" y="277.00" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">176</text>
 </g><g>
-<rect x="861.09" y="146.23" width="23.15" height="269.77" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
-<text x="872.67" y="140.23" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">357</text>
+<rect x="861.09" y="144.72" width="23.15" height="271.28" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
+<text x="872.67" y="138.72" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">359</text>
 </g><g>
 <rect x="898.43" y="119.02" width="23.15" height="296.98" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
 <text x="910.00" y="113.02" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">393</text>
@@ -112,7 +112,7 @@
 </g><g transform="translate(370 446)">
 <rect width="170" height="54" rx="12" fill="#0d1322" stroke="#2563eb" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">SAMPLED COMMITS</text>
-<text x="14" y="42" fill="#2563eb" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">3,521</text>
+<text x="14" y="42" fill="#2563eb" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">3,523</text>
 </g><g transform="translate(550 446)">
 <rect width="150" height="54" rx="12" fill="#0d1322" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">ACTIVE HOURS</text>
@@ -148,8 +148,8 @@
 <text x="569" y="547.1948470209339" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">340</text>
 <text x="569" y="590" text-anchor="middle" fill="#8b93a7" font-size="10.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">Fri</text>
 </g><g>
-<rect x="680" y="539.365539452496" width="34" height="34.63446054750403" rx="4" fill="#89e051" opacity="0.9"/>
-<text x="697" y="533.365539452496" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">566</text>
+<rect x="680" y="539.243156199678" width="34" height="34.75684380032206" rx="4" fill="#89e051" opacity="0.9"/>
+<text x="697" y="533.243156199678" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">568</text>
 <text x="697" y="590" text-anchor="middle" fill="#8b93a7" font-size="10.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">Sat</text>
 </g><g>
 <rect x="808" y="536" width="34" height="38" rx="4" fill="#89e051" opacity="0.9"/>
