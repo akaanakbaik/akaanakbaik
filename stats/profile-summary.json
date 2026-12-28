@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "28 Dec 2026, 06:49",
+  "generatedAt": "28 Dec 2026, 13:20",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.12 GB",
-  "totalSizeKb": 1176238,
+  "totalSizeKb": 1176278,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -2149,19 +2149,19 @@
     "pullRequests": 52,
     "issues": 15,
     "reposContributed": 3,
-    "totalCommitContributions": 3234,
+    "totalCommitContributions": 3159,
     "totalIssueContributions": 4,
-    "totalPRContributions": 19,
+    "totalPRContributions": 18,
     "totalPRReviews": 0,
-    "totalRepositoryContributions": 51,
-    "totalContributions": 4033
+    "totalRepositoryContributions": 50,
+    "totalContributions": 3962
   },
   "streak": {
     "currentStreak": 1,
     "longest": 80,
-    "lastActiveDate": "2026-12-26",
-    "activeDays": 203,
-    "totalContributions": 4033
+    "lastActiveDate": "2026-12-28",
+    "activeDays": 204,
+    "totalContributions": 3962
   },
   "commitHours": {
     "sampled": 3525,
@@ -2458,8 +2458,8 @@
   "codingAge": {
     "years": 2,
     "months": 4,
-    "days": 24,
-    "totalDays": 876,
+    "days": 25,
+    "totalDays": 877,
     "label": "2 years 4 months",
     "createdAt": "2024-08-03T01:58:16Z"
   },
@@ -2490,15 +2490,15 @@
       "pullRequests": 22,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 52,
+      "daysSincePush": 53,
       "commits": 171,
-      "score": 9.457790693205615,
+      "score": 9.443950265142153,
       "stars": 10,
       "forks": 0,
       "watchers": 0,
       "prs": 22,
-      "recency": 0.3148825535494548,
-      "scorePct": 84.09555791760447
+      "recency": 0.30796233951772384,
+      "scorePct": 83.97249339254034
     },
     {
       "name": "dastermv2",
@@ -2544,15 +2544,15 @@
       "pullRequests": 0,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 1,
+      "daysSincePush": 2,
       "commits": 31,
-      "score": 7.496174692990516,
+      "score": 7.453186426227374,
       "stars": 5,
       "forks": 1,
       "watchers": 0,
       "prs": 0,
-      "recency": 0.9780228724846005,
-      "scorePct": 66.65351491736168
+      "recency": 0.9565287391030293,
+      "scorePct": 66.27127741659373
     }
   ]
 }
