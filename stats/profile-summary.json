@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "28 Dec 2026, 13:20",
+  "generatedAt": "29 Dec 2026, 00:44",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -12,8 +12,8 @@
   "totalStars": 515,
   "totalForks": 27,
   "totalWatchers": 13,
-  "totalSize": "1.12 GB",
-  "totalSizeKb": 1176278,
+  "totalSize": "1.14 GB",
+  "totalSizeKb": 1198471,
   "topLanguage": "JavaScript",
   "accountAge": "2y 4m",
   "accountAgePrecise": "2 years 4 months",
@@ -22,38 +22,38 @@
   "recentRepo": "SakuSains",
   "largestRepo": "Hacktoberfest2025-3",
   "languageDistribution": {
-    "totalBytes": 53249699,
+    "totalBytes": 59999985,
     "languagesCount": 42,
-    "entropy": 2.495515300657159,
+    "entropy": 2.472095614186079,
     "entropyMax": 5.392317422778761,
-    "redundancy": 0.5372091245750192,
-    "hhi": 2626.8860601210718,
-    "gini": 0.8973181644964165,
-    "cr3": 77.59024891389527,
-    "cr5": 89.31141000440209,
+    "redundancy": 0.5415522825597752,
+    "hhi": 2704.451862082015,
+    "gini": 0.8991668251885319,
+    "cr3": 78.50241629227074,
+    "cr5": 89.14683395337516,
     "pareto80": {
       "count": 4,
       "totalCount": 42,
-      "share": 0.860576282318516
+      "share": 0.8601717483762704
     },
-    "topShare": 43.19068169756227,
-    "geomeanBytes": 6367.683674525153,
-    "medianBytes": 4632.5,
-    "cv": 3.1674787217136133,
+    "topShare": 45.01578125394531,
+    "geomeanBytes": 6821.88497541964,
+    "medianBytes": 4906,
+    "cv": 3.21849309782458,
     "byBytes": [
       {
         "name": "JavaScript",
-        "bytes": 22998908,
-        "repos": 71
+        "bytes": 27009462,
+        "repos": 72
       },
       {
         "name": "TypeScript",
-        "bytes": 12319365,
+        "bytes": 12437803,
         "repos": 31
       },
       {
         "name": "Python",
-        "bytes": 5998301,
+        "bytes": 7654173,
         "repos": 16
       },
       {
@@ -62,9 +62,14 @@
         "repos": 4
       },
       {
+        "name": "HTML",
+        "bytes": 1877795,
+        "repos": 53
+      },
+      {
         "name": "CSS",
-        "bytes": 1732629,
-        "repos": 52
+        "bytes": 1780633,
+        "repos": 53
       },
       {
         "name": "C++",
@@ -77,11 +82,6 @@
         "repos": 1
       },
       {
-        "name": "HTML",
-        "bytes": 1046445,
-        "repos": 52
-      },
-      {
         "name": "Java",
         "bytes": 938571,
         "repos": 7
@@ -92,14 +92,14 @@
         "repos": 7
       },
       {
+        "name": "Shell",
+        "bytes": 356052,
+        "repos": 27
+      },
+      {
         "name": "Dart",
         "bytes": 335080,
         "repos": 4
-      },
-      {
-        "name": "Shell",
-        "bytes": 294887,
-        "repos": 26
       },
       {
         "name": "Rust",
@@ -110,6 +110,11 @@
         "name": "Go",
         "bytes": 113542,
         "repos": 5
+      },
+      {
+        "name": "PowerShell",
+        "bytes": 30613,
+        "repos": 3
       },
       {
         "name": "PHP",
@@ -140,11 +145,6 @@
         "name": "Batchfile",
         "bytes": 6257,
         "repos": 4
-      },
-      {
-        "name": "PowerShell",
-        "bytes": 5710,
-        "repos": 2
       },
       {
         "name": "C#",
@@ -255,15 +255,15 @@
     "byRepo": [
       {
         "name": "JavaScript",
-        "repos": 71
-      },
-      {
-        "name": "HTML",
-        "repos": 52
+        "repos": 72
       },
       {
         "name": "CSS",
-        "repos": 52
+        "repos": 53
+      },
+      {
+        "name": "HTML",
+        "repos": 53
       },
       {
         "name": "TypeScript",
@@ -271,7 +271,7 @@
       },
       {
         "name": "Shell",
-        "repos": 26
+        "repos": 27
       },
       {
         "name": "Python",
@@ -314,6 +314,10 @@
         "repos": 4
       },
       {
+        "name": "PowerShell",
+        "repos": 3
+      },
+      {
         "name": "Rust",
         "repos": 3
       },
@@ -327,10 +331,6 @@
       },
       {
         "name": "C#",
-        "repos": 2
-      },
-      {
-        "name": "PowerShell",
         "repos": 2
       },
       {
@@ -425,14 +425,14 @@
   },
   "codeTotals": {
     "totals": {
-      "files": 18460,
-      "lines": 3541661,
-      "codeLines": 3291809,
-      "chars": 150170072,
-      "nonWsChars": 114131596,
-      "bytes": 151644492
+      "files": 19021,
+      "lines": 3656069,
+      "codeLines": 3398844,
+      "chars": 156916147,
+      "nonWsChars": 119578006,
+      "bytes": 158397383
     },
-    "scannedFiles": 18462,
+    "scannedFiles": 19023,
     "excludedFiles": 2,
     "exclusionSamples": [
       {
@@ -450,27 +450,27 @@
     "perLang": [
       {
         "name": "JavaScript",
-        "files": 9375,
-        "lines": 2173846,
-        "codeLines": 2049563,
-        "chars": 97826957,
-        "bytes": 98150231
+        "files": 9658,
+        "lines": 2232385,
+        "codeLines": 2106501,
+        "chars": 101841548,
+        "bytes": 102166955
       },
       {
         "name": "TypeScript",
-        "files": 5745,
-        "lines": 897034,
-        "codeLines": 826614,
-        "chars": 34774584,
-        "bytes": 34813156
+        "files": 5784,
+        "lines": 901221,
+        "codeLines": 830471,
+        "chars": 34892992,
+        "bytes": 34931594
       },
       {
         "name": "Python",
-        "files": 942,
-        "lines": 147376,
-        "codeLines": 125522,
-        "chars": 5841880,
-        "bytes": 5857525
+        "files": 1110,
+        "lines": 184784,
+        "codeLines": 158254,
+        "chars": 7479693,
+        "bytes": 7495414
       },
       {
         "name": "Kotlin",
@@ -482,11 +482,11 @@
       },
       {
         "name": "CSS",
-        "files": 112,
-        "lines": 66459,
-        "codeLines": 62102,
-        "chars": 2254636,
-        "bytes": 2260819
+        "files": 126,
+        "lines": 68708,
+        "codeLines": 64232,
+        "chars": 2317825,
+        "bytes": 2324012
       },
       {
         "name": "C++",
@@ -497,20 +497,20 @@
         "bytes": 1107070
       },
       {
+        "name": "HTML",
+        "files": 176,
+        "lines": 34831,
+        "codeLines": 32465,
+        "chars": 1950162,
+        "bytes": 1956050
+      },
+      {
         "name": "Java",
         "files": 414,
         "lines": 30391,
         "codeLines": 25714,
         "chars": 937878,
         "bytes": 938571
-      },
-      {
-        "name": "HTML",
-        "files": 143,
-        "lines": 25023,
-        "codeLines": 23053,
-        "chars": 1123365,
-        "bytes": 1124700
       },
       {
         "name": "C",
@@ -530,11 +530,11 @@
       },
       {
         "name": "Shell",
-        "files": 77,
-        "lines": 8288,
-        "codeLines": 7306,
-        "chars": 271694,
-        "bytes": 283572
+        "files": 97,
+        "lines": 9949,
+        "codeLines": 8774,
+        "chars": 331930,
+        "bytes": 343828
       },
       {
         "name": "Protocol Buffer",
@@ -562,11 +562,11 @@
       },
       {
         "name": "PowerShell",
-        "files": 43,
-        "lines": 1310,
-        "codeLines": 1245,
-        "chars": 39104,
-        "bytes": 39107
+        "files": 47,
+        "lines": 1866,
+        "codeLines": 1743,
+        "chars": 64145,
+        "bytes": 64148
       },
       {
         "name": "Batchfile",
@@ -821,6 +821,16 @@
         "topLanguage": "JavaScript"
       },
       {
+        "repo": "SakuSains",
+        "files": 719,
+        "lines": 137307,
+        "codeLines": 128364,
+        "chars": 7441285,
+        "nonWsChars": 5908178,
+        "bytes": 7448122,
+        "topLanguage": "JavaScript"
+      },
+      {
         "repo": "SmartIsland",
         "files": 511,
         "lines": 98386,
@@ -898,16 +908,6 @@
         "chars": 1219053,
         "nonWsChars": 867179,
         "bytes": 1219180,
-        "topLanguage": "TypeScript"
-      },
-      {
-        "repo": "SakuSains",
-        "files": 158,
-        "lines": 22899,
-        "codeLines": 21329,
-        "chars": 695210,
-        "nonWsChars": 461768,
-        "bytes": 695231,
         "topLanguage": "TypeScript"
       },
       {
@@ -2099,8 +2099,8 @@
     {
       "name": "SakuSains",
       "url": "https://github.com/akaanakbaik/SakuSains",
-      "language": "TypeScript",
-      "updatedAt": "2026-11-29T11:30:12Z"
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T09:34:12Z"
     },
     {
       "name": "musika",
@@ -2149,22 +2149,22 @@
     "pullRequests": 52,
     "issues": 15,
     "reposContributed": 3,
-    "totalCommitContributions": 3159,
+    "totalCommitContributions": 3167,
     "totalIssueContributions": 4,
     "totalPRContributions": 18,
     "totalPRReviews": 0,
     "totalRepositoryContributions": 50,
-    "totalContributions": 3962
+    "totalContributions": 3970
   },
   "streak": {
     "currentStreak": 1,
     "longest": 80,
     "lastActiveDate": "2026-12-28",
     "activeDays": 204,
-    "totalContributions": 3962
+    "totalContributions": 3970
   },
   "commitHours": {
-    "sampled": 3525,
+    "sampled": 3533,
     "hourCounts": [
       153,
       55,
@@ -2181,18 +2181,18 @@
       152,
       119,
       99,
-      97,
-      153,
+      99,
+      155,
       163,
       160,
       136,
-      176,
+      178,
       359,
-      393,
+      395,
       399
     ],
     "weekdayCounts": [
-      520,
+      528,
       473,
       469,
       532,
@@ -2217,14 +2217,14 @@
         63,
         14,
         4,
-        2,
-        26,
+        4,
+        28,
         49,
         36,
         28,
-        35,
+        37,
         43,
-        46,
+        48,
         29
       ],
       [
@@ -2395,8 +2395,8 @@
     ],
     "peakHour": 23,
     "peakWeekday": "Sun",
-    "circularMean": 20.290803627544467,
-    "circularStd": 6.24764453984226,
+    "circularMean": 20.278257096168737,
+    "circularStd": 6.240254727306425,
     "activeHours": 24,
     "reposWithCommits": 91,
     "topCommitRepos": [
@@ -2421,35 +2421,35 @@
         "count": 125
       }
     ],
-    "latestDate": "2026-12-26T16:28:50Z",
+    "latestDate": "2026-12-28T15:05:33Z",
     "rhythm": {
       "label": "Night Owl",
       "emoji": "🦉",
-      "share": 0.3262411347517731,
+      "share": 0.3260684970280215,
       "buckets": [
         {
           "name": "Night Owl",
           "emoji": "🦉",
-          "count": 1150,
-          "pct": 32.62411347517731
+          "count": 1152,
+          "pct": 32.60684970280215
         },
         {
           "name": "Early Bird",
           "emoji": "🐦",
           "count": 520,
-          "pct": 14.75177304964539
+          "pct": 14.71836965751486
         },
         {
           "name": "Day Coder",
           "emoji": "☀️",
-          "count": 861,
-          "pct": 24.425531914893618
+          "count": 865,
+          "pct": 24.483441834135295
         },
         {
           "name": "Evening",
           "emoji": "🌆",
-          "count": 994,
-          "pct": 28.198581560283685
+          "count": 996,
+          "pct": 28.191338805547694
         }
       ],
       "peakHour": 23
@@ -2526,15 +2526,15 @@
       "pullRequests": 2,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 58,
+      "daysSincePush": 59,
       "commits": 142,
-      "score": 8.328573937281586,
+      "score": 8.31646116391631,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 2,
-      "recency": 0.275576809498595,
-      "scorePct": 74.05493467061737
+      "recency": 0.26952042281595745,
+      "scorePct": 73.94723188176054
     },
     {
       "name": "my-cdn",

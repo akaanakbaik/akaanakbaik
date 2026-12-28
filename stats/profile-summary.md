@@ -1,6 +1,6 @@
 # Profile Metrics Summary
 
-Generated: 28 Dec 2026, 13:20
+Generated: 29 Dec 2026, 00:44
 
 ## Account
 
@@ -17,41 +17,41 @@ Generated: 28 Dec 2026, 13:20
 | Total stars | 515 |
 | Total forks | 27 |
 | Total watchers | 13 |
-| Total repo size | 1.12 GB |
+| Total repo size | 1.14 GB |
 | Top language | JavaScript |
 
 ## Code Totals (scanned from all repositories)
 
 | Metric | Value |
 | --- | ---: |
-| Source files counted | 18,460 |
-| Tracked source candidates | 18,462 |
+| Source files counted | 19,021 |
+| Tracked source candidates | 19,023 |
 | Excluded source candidates | 2 |
-| Source lines (physical) | 3,541,661 |
-| Source lines (non-empty) | 3,291,809 |
-| Source characters (Unicode) | 150,170,072 |
-| Non-whitespace characters | 114,131,596 |
-| Bytes scanned | 144.62 MB |
+| Source lines (physical) | 3,656,069 |
+| Source lines (non-empty) | 3,398,844 |
+| Source characters (Unicode) | 156,916,147 |
+| Non-whitespace characters | 119,578,006 |
+| Bytes scanned | 151.06 MB |
 
 ## Lines of Code per Language
 
 | Language | Lines | Chars | Files |
 | --- | ---: | ---: | ---: |
-| JavaScript | 2,049,563 | 97,826,957 | 9,375 |
-| TypeScript | 826,614 | 34,774,584 | 5,745 |
-| Python | 125,522 | 5,841,880 | 942 |
+| JavaScript | 2,106,501 | 101,841,548 | 9,658 |
+| TypeScript | 830,471 | 34,892,992 | 5,784 |
+| Python | 158,254 | 7,479,693 | 1,110 |
 | Kotlin | 89,564 | 4,514,728 | 512 |
-| CSS | 62,102 | 2,254,636 | 112 |
+| CSS | 64,232 | 2,317,825 | 126 |
 | C++ | 37,192 | 1,106,284 | 662 |
+| HTML | 32,465 | 1,950,162 | 176 |
 | Java | 25,714 | 937,878 | 414 |
-| HTML | 23,053 | 1,123,365 | 143 |
 | C | 15,682 | 452,275 | 165 |
 | Dart | 8,916 | 335,021 | 58 |
-| Shell | 7,306 | 271,694 | 77 |
+| Shell | 8,774 | 331,930 | 97 |
 | Protocol Buffer | 6,088 | 214,771 | 3 |
 | Rust | 5,021 | 201,964 | 24 |
 | Go | 4,094 | 121,397 | 26 |
-| PowerShell | 1,245 | 39,104 | 43 |
+| PowerShell | 1,743 | 64,145 | 47 |
 | Batchfile | 1,091 | 29,323 | 49 |
 | PHP | 828 | 32,078 | 16 |
 | SQL | 542 | 31,386 | 30 |
@@ -83,16 +83,16 @@ Generated: 28 Dec 2026, 13:20
 | Statistic | Value |
 | --- | ---: |
 | Distinct languages | 42 |
-| Shannon entropy | 2.496 bits (max 5.392) |
-| Redundancy | 53.7% |
-| Herfindahl-Hirschman Index | 2626.9 (×10⁴) |
-| Gini coefficient | 0.8973 |
-| CR₃ concentration | 77.59% |
-| CR₅ concentration | 89.31% |
+| Shannon entropy | 2.472 bits (max 5.392) |
+| Redundancy | 54.2% |
+| Herfindahl-Hirschman Index | 2704.5 (×10⁴) |
+| Gini coefficient | 0.8992 |
+| CR₃ concentration | 78.50% |
+| CR₅ concentration | 89.15% |
 | Pareto 80% coverage | top 4 of 42 languages |
-| Top language share | 43.19% |
-| Geometric mean bytes | 6.4K |
-| Coefficient of variation | 3.167 |
+| Top language share | 45.02% |
+| Geometric mean bytes | 6.8K |
+| Coefficient of variation | 3.218 |
 
 ## Activity & Streak
 
@@ -101,8 +101,8 @@ Generated: 28 Dec 2026, 13:20
 | Current streak | 1 day |
 | Longest streak | 80 days |
 | Active days (365d) | 204 |
-| Total contributions (365d) | 3962 |
-| Total commits | 3,159 |
+| Total contributions (365d) | 3970 |
+| Total commits | 3,167 |
 | Pull requests | 52 |
 | Issues | 15 |
 | PR reviews | 0 |
@@ -110,33 +110,33 @@ Generated: 28 Dec 2026, 13:20
 | Peak coding hour | 23:00 WIB |
 | Circular mean hour | 20.3:00 |
 | Busiest weekday | Sun |
-| Commits sampled | 3,525 |
+| Commits sampled | 3,533 |
 
 ## Language Bytes
 
 | Language | Repos | Bytes | Share |
 | --- | ---: | ---: | ---: |
-| JavaScript | 71 | 22998908 | 43.19% |
-| TypeScript | 31 | 12319365 | 23.14% |
-| Python | 16 | 5998301 | 11.26% |
-| Kotlin | 4 | 4508854 | 8.47% |
-| CSS | 52 | 1732629 | 3.25% |
-| C++ | 9 | 1114294 | 2.09% |
-| Jupyter Notebook | 1 | 1077015 | 2.02% |
-| HTML | 52 | 1046445 | 1.97% |
-| Java | 7 | 938571 | 1.76% |
-| C | 7 | 447195 | 0.84% |
-| Dart | 4 | 335080 | 0.63% |
-| Shell | 26 | 294887 | 0.55% |
-| Rust | 3 | 204518 | 0.38% |
-| Go | 5 | 113542 | 0.21% |
+| JavaScript | 72 | 27009462 | 45.02% |
+| TypeScript | 31 | 12437803 | 20.73% |
+| Python | 16 | 7654173 | 12.76% |
+| Kotlin | 4 | 4508854 | 7.51% |
+| HTML | 53 | 1877795 | 3.13% |
+| CSS | 53 | 1780633 | 2.97% |
+| C++ | 9 | 1114294 | 1.86% |
+| Jupyter Notebook | 1 | 1077015 | 1.80% |
+| Java | 7 | 938571 | 1.56% |
+| C | 7 | 447195 | 0.75% |
+| Shell | 27 | 356052 | 0.59% |
+| Dart | 4 | 335080 | 0.56% |
+| Rust | 3 | 204518 | 0.34% |
+| Go | 5 | 113542 | 0.19% |
+| PowerShell | 3 | 30613 | 0.05% |
 | PHP | 5 | 27465 | 0.05% |
-| CMake | 1 | 19831 | 0.04% |
+| CMake | 1 | 19831 | 0.03% |
 | PLpgSQL | 1 | 17731 | 0.03% |
 | Dockerfile | 11 | 16861 | 0.03% |
 | Jinja | 1 | 16737 | 0.03% |
 | Batchfile | 4 | 6257 | 0.01% |
-| PowerShell | 2 | 5710 | 0.01% |
 | C# | 2 | 3555 | 0.01% |
 | Swift | 2 | 2515 | 0.00% |
 | Assembly | 2 | 1132 | 0.00% |

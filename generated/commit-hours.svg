@@ -72,11 +72,11 @@
 <rect x="599.76" y="341.56" width="23.15" height="74.44" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
 <text x="611.33" y="335.56" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">99</text>
 </g><g>
-<rect x="637.09" y="343.07" width="23.15" height="72.93" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
-<text x="648.67" y="337.07" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">97</text>
+<rect x="637.09" y="341.56" width="23.15" height="74.44" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
+<text x="648.67" y="335.56" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">99</text>
 </g><g>
-<rect x="674.43" y="300.96" width="23.15" height="115.04" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
-<text x="686.00" y="294.96" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">153</text>
+<rect x="674.43" y="299.46" width="23.15" height="116.54" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
+<text x="686.00" y="293.46" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">155</text>
 </g><g>
 <rect x="711.76" y="293.44" width="23.15" height="122.56" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
 <text x="723.33" y="287.44" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">163</text>
@@ -87,14 +87,14 @@
 <rect x="786.43" y="313.74" width="23.15" height="102.26" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
 <text x="798.00" y="307.74" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">136</text>
 </g><g>
-<rect x="823.76" y="283.67" width="23.15" height="132.33" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
-<text x="835.33" y="277.67" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">176</text>
+<rect x="823.76" y="282.17" width="23.15" height="133.83" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
+<text x="835.33" y="276.17" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">178</text>
 </g><g>
 <rect x="861.09" y="146.08" width="23.15" height="269.92" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
 <text x="872.67" y="140.08" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">359</text>
 </g><g>
-<rect x="898.43" y="120.51" width="23.15" height="295.49" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
-<text x="910.00" y="114.51" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">393</text>
+<rect x="898.43" y="119.01" width="23.15" height="296.99" rx="3.5" fill="url(#hourGrad)" opacity="0.85"/>
+<text x="910.00" y="113.01" text-anchor="middle" fill="#8b93a7" font-size="9.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">395</text>
 </g><g>
 <rect x="935.76" y="116.00" width="23.15" height="300.00" rx="3.5" fill="url(#peakGrad)" opacity="1"/>
 <text x="947.33" y="110.00" text-anchor="middle" fill="#fbbf24" font-size="9.5" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">399</text>
@@ -112,7 +112,7 @@
 </g><g transform="translate(370 446)">
 <rect width="170" height="54" rx="12" fill="#0d1322" stroke="#2563eb" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">SAMPLED COMMITS</text>
-<text x="14" y="42" fill="#2563eb" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">3,525</text>
+<text x="14" y="42" fill="#2563eb" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">3,533</text>
 </g><g transform="translate(550 446)">
 <rect width="150" height="54" rx="12" fill="#0d1322" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2"/>
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">ACTIVE HOURS</text>
@@ -128,8 +128,8 @@
 </g>
 <text x="30" y="526" fill="#94a3b8" font-size="11" font-weight="800" letter-spacing="1.3" font-family="Inter,'Segoe UI',system-ui,sans-serif">COMMITS BY WEEKDAY</text>
 <g>
-<rect x="40" y="542.1803542673108" width="34" height="31.819645732689214" rx="4" fill="#89e051" opacity="0.9"/>
-<text x="57" y="536.1803542673108" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">520</text>
+<rect x="40" y="541.6908212560386" width="34" height="32.309178743961354" rx="4" fill="#89e051" opacity="0.9"/>
+<text x="57" y="535.6908212560386" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">528</text>
 <text x="57" y="590" text-anchor="middle" fill="#8b93a7" font-size="10.5" font-family="Inter,'Segoe UI',system-ui,sans-serif">Mon</text>
 </g><g>
 <rect x="168" y="545.0563607085346" width="34" height="28.94363929146538" rx="4" fill="#89e051" opacity="0.9"/>
