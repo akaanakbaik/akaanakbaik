@@ -50,7 +50,7 @@
 </g><g>
 <rect x="1019.48" y="391.45" width="92.04" height="58.55" rx="6" fill="#e9d5ff"/>
 <text x="1065.50" y="381.45" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">6</text>
-<text x="1065.50" y="364.45" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">81.4% lines</text>
+<text x="1065.50" y="364.45" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-weight="700" font-family="Inter,'Segoe UI',system-ui,sans-serif">81.5% lines</text>
 <text x="1065.50" y="472" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600" font-family="Inter,'Segoe UI',system-ui,sans-serif">100k+</text>
 </g><g transform="translate(30 548)">
 <rect width="165" height="54" rx="12" fill="#0d1322" stroke="#4338ca" stroke-opacity="0.35" stroke-width="1.2"/>
@@ -77,5 +77,5 @@
 <text x="14" y="20" fill="#8b93a7" font-size="10.5" font-weight="700" letter-spacing="1.2" font-family="Inter,'Segoe UI',system-ui,sans-serif">TOTAL</text>
 <text x="14" y="42" fill="#7e22ce" font-size="17" font-weight="800" font-family="Inter,'Segoe UI',system-ui,sans-serif">3.4M lines</text>
 </g>
-<text x="30" y="626" fill="#64748b" font-size="11" font-family="Inter,'Segoe UI',system-ui,sans-serif">Buckets are magnitude bands of non-blank tracked source lines per repository · generated 29 Dec 2026, 16:29</text>
+<text x="30" y="626" fill="#64748b" font-size="11" font-family="Inter,'Segoe UI',system-ui,sans-serif">Buckets are magnitude bands of non-blank tracked source lines per repository · generated 30 Dec 2026, 00:57</text>
 </svg>
