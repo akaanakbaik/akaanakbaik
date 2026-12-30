@@ -2,7 +2,7 @@
 
 **Periode:** 30 Nov – 30 Dec · dihasilkan otomatis oleh GitHub Actions
 
-Selama 30 hari terakhir (30 Nov – 30 Dec), aku membuat 55 commit di 4 repositori dan aktif selama 11 hari — rata-rata 5.0 commit per hari aktif.
+Selama 30 hari terakhir (30 Nov – 30 Dec), aku membuat 55 commit di 4 repositori dan aktif selama 10 hari — rata-rata 5.5 commit per hari aktif.
 
 Hari paling produktif adalah 07 Dec dengan 12 commit, dan Mon menjadi hari tersibuk dalam seminggu. Puncak aktivitas terjadi sekitar jam 22:00 WIB — aku paling produktif di malam hari (night owl mode).
 
@@ -22,8 +22,8 @@ Kesimpulan: bulan yang santai — waktu untuk recharge dan mulai proyek baru. Te
 | Metrik | Nilai |
 | --- | ---: |
 | Total commit (30 hari) | 55 |
-| Hari aktif | 11 / 30 |
-| Commit per hari aktif | 5.0 |
+| Hari aktif | 10 / 30 |
+| Commit per hari aktif | 5.5 |
 | Hari tersibuk | 07 Dec (12 commit) |
 | Hari tersibuk (pekan) | Mon |
 | Jam puncak | 22:00 WIB |
