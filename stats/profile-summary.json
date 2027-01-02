@@ -1,6 +1,6 @@
 {
   "username": "akaanakbaik",
-  "generatedAt": "02 Jan 2027, 18:26",
+  "generatedAt": "03 Jan 2027, 01:20",
   "publicRepos": 116,
   "originalRepos": 95,
   "forkedRepos": 21,
@@ -13,7 +13,7 @@
   "totalForks": 27,
   "totalWatchers": 13,
   "totalSize": "1.33 GB",
-  "totalSizeKb": 1389410,
+  "totalSizeKb": 1389451,
   "topLanguage": "JavaScript",
   "accountAge": "2y 5m",
   "accountAgePrecise": "2 years 4 months",
@@ -2526,15 +2526,15 @@
       "pullRequests": 2,
       "issues": 0,
       "discussions": 0,
-      "daysSincePush": 63,
+      "daysSincePush": 64,
       "commits": 142,
-      "score": 8.270614246167609,
+      "score": 8.259775260324698,
       "stars": 5,
       "forks": 2,
       "watchers": 0,
       "prs": 2,
-      "recency": 0.2465969639416065,
-      "scorePct": 73.53957619853112
+      "recency": 0.2411774710201514,
+      "scorePct": 73.44319950853148
     },
     {
       "name": "my-cdn",
